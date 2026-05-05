@@ -1,0 +1,11 @@
+{
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "wiki/sources",
+  "attachmentFolderPath": "raw/assets",
+  "showUnsupportedFiles": false,
+  "spellcheck": false,
+  "promptDelete": true,
+  "trashOption": "local"
+}

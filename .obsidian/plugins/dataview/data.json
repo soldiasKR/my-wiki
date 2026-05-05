@@ -1,0 +1,13 @@
+{
+  "enableDataviewJs": true,
+  "enableInlineDataview": true,
+  "enableInlineDataviewJs": true,
+  "prettyRenderInlineFields": true,
+  "dataviewJsKeyword": "dataviewjs",
+  "inlineQueryPrefix": "=",
+  "inlineJsQueryPrefix": "$=",
+  "refreshInterval": 2500,
+  "defaultDateFormat": "YYYY-MM-DD",
+  "warnOnEmptyResult": false,
+  "renderNullAs": "\\-"
+}
